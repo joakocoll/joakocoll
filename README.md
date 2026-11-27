@@ -75,7 +75,7 @@
 
 <h2 align="center">🚀 Featured Projects</h2>
 
-### 🏛️ [ClubsCuotas](https://github.com/joakocoll/clubCluotas)
+### 🏛️ [ClubsCuotas](https://github.com/joakocoll/ClubCuotas)
 Full-stack system for managing sports club members and membership fees.
 Containerized microservices architecture with isolated build contexts in a monorepo.
 
