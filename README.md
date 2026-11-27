@@ -227,7 +227,6 @@ Stack propio con KVM, Docker Compose, **backups multicapa** (Rclone + ZSTD), bot
 <h2 align="center">🎓 Educación</h2>
 
 <p align="center">
-🎓 Lic. en Ciencias de la Computación — UBA <em>(en curso)</em><br/>
 ⚙️ Técnico Universitario en Programación — UTN<br/>
 🔐 Diplomado en Redes Linux + Ciberseguridad — UTN Delta
 </p>
